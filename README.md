@@ -1,10 +1,23 @@
 <h1 align="center">Hey, I'm Vaibhav</h1>
-<h3 align="center">.NET Full-Stack Developer | Building tools & solving problems</h3>
+<h3 align="center">Senior Software Engineer | Event-driven .NET on Azure</h3>
 
 <p align="center">
+  <a href="https://audacity01.github.io/"><img src="https://img.shields.io/badge/Portfolio-audacity01.github.io-0A0A0B?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/vaibhav-joshi-363881241"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:vaibjo.2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:vaibhav.joshi224152@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+---
+
+### What I do
+
+I build and run event-driven C# and .NET microservices on Azure for a US-based healthcare client: App Service APIs,
+Azure Functions, Service Bus, Azure SQL and Camunda 8 job workers. Most of that work is making distributed parts agree:
+handlers that are safe to run twice, retries with backoff before anything dead-letters, and tracing that follows a
+request across Service Bus, HTTP and SQL. I also build Python integrations and AI tooling on Azure AI Foundry with MCP.
+
+Anonymized case studies from that work, with architecture figures and decision records:
+**[audacity01.github.io/work/platform](https://audacity01.github.io/work/platform/)**
 
 ---
 
@@ -21,28 +34,20 @@ and a 13" laptop.
 
 ---
 
-### About Me
+### Code on GitHub
 
-- Working with **C#, .NET, ASP.NET Core and SQL Server** daily
-- Building cross-platform desktop apps with **.NET and Avalonia**
-- Building side projects in **Python** for automation and scripting
-- Practicing **DSA** in both C# and Python
-- Currently exploring **AI/ML and DevOps**
-- Based in India
-
----
-
-### Projects
+Every repository below runs its tests in CI and explains its design decisions in its README.
+More detail on **[audacity01.github.io/code](https://audacity01.github.io/code/)**.
 
 | Project | What it is | Built with |
 |---|---|---|
-| [MouseBridge](https://github.com/Audacity01/mousebridge-releases) | One mouse and keyboard for Windows and macOS | .NET 10, Avalonia |
-| [indian-banquet-tracker](https://github.com/Audacity01/indian-banquet-tracker) | Full-stack banquet bidding tracker | React, FastAPI, SQL Server |
-| [Expense-Tracker](https://github.com/Audacity01/Expense-Tracker) | Expense tracking app | ASP.NET Core |
-| [cli-tools-dotnet](https://github.com/Audacity01/cli-tools-dotnet) | Developer CLI tools: JSON formatter, CSV converter and more | .NET |
-| [dotnet-toolbox](https://github.com/Audacity01/dotnet-toolbox) | Reusable .NET utility classes and extension methods | C# |
-| [python-scripts](https://github.com/Audacity01/python-scripts) | Scripts for automation, data processing and everyday tasks | Python |
-| [leetcode-csharp-python](https://github.com/Audacity01/leetcode-csharp-python) | Daily LeetCode solutions, organized by topic and difficulty | C#, Python |
+| [devkit](https://github.com/Audacity01/devkit) | One command-line tool for JSON, CSV, Base64, checksums, URLs and a safe find-and-replace | .NET 10, Native AOT |
+| [indian-banquet-tracker](https://github.com/Audacity01/indian-banquet-tracker) | Plan Indian banquet events: vendor bids, costs and budget analytics | FastAPI, React, SQL Server, Docker |
+| [aspnetcore-mvc-blog](https://github.com/Audacity01/aspnetcore-mvc-blog) | A tutorial-born ASP.NET Core MVC blog, hardened with a test per fix and made Azure-ready | .NET 10, EF Core, Bicep |
+| [dotnet-toolbox](https://github.com/Audacity01/dotnet-toolbox) | A small, tested .NET helper library | .NET 10 |
+| [leetcode-csharp-python](https://github.com/Audacity01/leetcode-csharp-python) | LeetCode solutions in C# and Python, by topic, with tests and complexity notes | C#, Python |
+| [python-scripts](https://github.com/Audacity01/python-scripts) | Standard-library Python command-line utilities, tested on Linux and Windows | Python |
+| [Audacity01.github.io](https://github.com/Audacity01/Audacity01.github.io) | This portfolio's source | Astro, TypeScript |
 
 ---
 
@@ -52,27 +57,30 @@ and a 13" laptop.
   <b>Languages</b><br />
   <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
 </p>
 
 <p>
-  <b>Frameworks</b><br />
+  <b>Backend</b><br />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square" alt="Avalonia" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" />
+  <img src="https://img.shields.io/badge/Camunda_8-FC5D0D?style=flat-square&logo=camunda&logoColor=white" alt="Camunda 8" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square" alt="Avalonia" />
 </p>
 
 <p>
-  <b>Data, cloud and tools</b><br />
+  <b>Azure, data and delivery</b><br />
+  <img src="https://img.shields.io/badge/App_Service-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure App Service" />
+  <img src="https://img.shields.io/badge/Azure_Functions-0062AD?style=flat-square&logo=azurefunctions&logoColor=white" alt="Azure Functions" />
+  <img src="https://img.shields.io/badge/Service_Bus-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Service Bus" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Cosmos_DB-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Cosmos DB" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Azure Databricks" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
