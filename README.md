@@ -41,7 +41,7 @@ More detail on **[audacity01.github.io/code](https://audacity01.github.io/code/)
 
 | Project | What it is | Built with |
 |---|---|---|
-| [devkit](https://github.com/Audacity01/devkit) | One command-line tool for JSON, CSV, Base64, checksums, URLs and a safe find-and-replace | .NET 10, Native AOT |
+| [devkit](https://github.com/Audacity01/devkit) | One command-line tool for JSON, CSV, Base64, checksums, URLs and a safe find-and-replace. On [NuGet](https://www.nuget.org/packages/Audacity01.DevKit): `dotnet tool install -g Audacity01.DevKit` | .NET 10, Native AOT |
 | [indian-banquet-tracker](https://github.com/Audacity01/indian-banquet-tracker) | Plan Indian banquet events: vendor bids, costs and budget analytics | FastAPI, React, SQL Server, Docker |
 | [aspnetcore-mvc-blog](https://github.com/Audacity01/aspnetcore-mvc-blog) | A tutorial-born ASP.NET Core MVC blog, hardened with a test per fix and made Azure-ready | .NET 10, EF Core, Bicep |
 | [dotnet-toolbox](https://github.com/Audacity01/dotnet-toolbox) | A small, tested .NET helper library | .NET 10 |
